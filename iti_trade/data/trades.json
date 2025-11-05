@@ -1,0 +1,50 @@
+[
+  {
+    "id": "trade_001",
+    "name": "Electrician",
+    "category": "Engineering",
+    "duration_months": 24,
+    "description": "Comprehensive training in electrical systems, wiring, and safety protocols",
+    "eligibility": "10th Pass with Science and Mathematics",
+    "certification": "National Trade Certificate (NTC)",
+    "job_prospects": [
+      "Residential Electrician",
+      "Industrial Electrician",
+      "Maintenance Electrician"
+    ],
+    "created_at": "2024-01-15T10:00:00Z",
+    "updated_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "trade_002",
+    "name": "Fitter",
+    "category": "Mechanical",
+    "duration_months": 18,
+    "description": "Training in fitting, assembly, and maintenance of mechanical systems",
+    "eligibility": "10th Pass",
+    "certification": "National Trade Certificate (NTC)",
+    "job_prospects": [
+      "Mechanical Fitter",
+      "Assembly Fitter",
+      "Maintenance Fitter"
+    ],
+    "created_at": "2024-01-15T10:00:00Z",
+    "updated_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "trade_003",
+    "name": "Computer Operator and Programming Assistant (COPA)",
+    "category": "IT",
+    "duration_months": 12,
+    "description": "Training in computer operations, programming basics, and office automation",
+    "eligibility": "10th Pass",
+    "certification": "National Trade Certificate (NTC)",
+    "job_prospects": [
+      "Data Entry Operator",
+      "Computer Operator",
+      "Office Assistant"
+    ],
+    "created_at": "2024-01-15T10:00:00Z",
+    "updated_at": "2024-01-15T10:00:00Z"
+  }
+]

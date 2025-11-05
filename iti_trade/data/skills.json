@@ -1,0 +1,42 @@
+[
+  {
+    "id": "skill_001",
+    "trade_id": "trade_001",
+    "name": "Electrical Wiring",
+    "level": "intermediate",
+    "description": "Installation and maintenance of electrical wiring systems",
+    "practical_hours_required": 200,
+    "certification_available": true,
+    "created_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "skill_002",
+    "trade_id": "trade_001",
+    "name": "Circuit Analysis",
+    "level": "advanced",
+    "description": "Analysis and troubleshooting of electrical circuits",
+    "practical_hours_required": 150,
+    "certification_available": true,
+    "created_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "skill_003",
+    "trade_id": "trade_002",
+    "name": "Mechanical Assembly",
+    "level": "intermediate",
+    "description": "Assembly of mechanical components and systems",
+    "practical_hours_required": 180,
+    "certification_available": true,
+    "created_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "skill_004",
+    "trade_id": "trade_003",
+    "name": "Python Programming",
+    "level": "beginner",
+    "description": "Basic programming concepts using Python",
+    "practical_hours_required": 100,
+    "certification_available": true,
+    "created_at": "2024-01-15T10:00:00Z"
+  }
+]

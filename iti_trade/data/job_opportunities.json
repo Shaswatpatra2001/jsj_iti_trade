@@ -1,0 +1,60 @@
+[
+  {
+    "id": "job_001",
+    "trade_id": "trade_001",
+    "title": "Junior Electrician",
+    "company": "Power Solutions Ltd.",
+    "location": "Mumbai, Maharashtra",
+    "salary_range": "₹15,000 - ₹25,000 per month",
+    "employment_type": "full_time",
+    "description": "Looking for a junior electrician to assist in residential electrical projects",
+    "required_skills": [
+      "Electrical Wiring",
+      "Safety Protocols"
+    ],
+    "experience_required": "0-1 years",
+    "application_deadline": "2024-12-31T23:59:59Z",
+    "contact_email": "career@powersolutions.com",
+    "is_active": true,
+    "created_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "job_002",
+    "trade_id": "trade_002",
+    "title": "Mechanical Fitter",
+    "company": "Precision Engineering Corp.",
+    "location": "Pune, Maharashtra",
+    "salary_range": "₹18,000 - ₹30,000 per month",
+    "employment_type": "full_time",
+    "description": "Required mechanical fitter for assembly line operations",
+    "required_skills": [
+      "Mechanical Assembly",
+      "Blueprint Reading"
+    ],
+    "experience_required": "1-2 years",
+    "application_deadline": "2024-11-30T23:59:59Z",
+    "contact_email": "hr@precisionengg.com",
+    "is_active": true,
+    "created_at": "2024-01-15T10:00:00Z"
+  },
+  {
+    "id": "job_003",
+    "trade_id": "trade_003",
+    "title": "Data Entry Operator",
+    "company": "Tech Services India",
+    "location": "Bangalore, Karnataka",
+    "salary_range": "₹12,000 - ₹20,000 per month",
+    "employment_type": "full_time",
+    "description": "Data entry and computer operations position",
+    "required_skills": [
+      "Typing",
+      "MS Office",
+      "Basic Programming"
+    ],
+    "experience_required": "0-1 years",
+    "application_deadline": "2024-10-31T23:59:59Z",
+    "contact_email": "jobs@techservices.com",
+    "is_active": true,
+    "created_at": "2024-01-15T10:00:00Z"
+  }
+]
